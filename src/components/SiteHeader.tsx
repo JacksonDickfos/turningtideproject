@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { Container } from "@/components/Container";
-import { StayConnectedTrigger } from "@/components/StayConnectedModal";
+import { site } from "@/content/site";
 
 export function SiteHeader() {
   return (
@@ -23,7 +23,9 @@ export function SiteHeader() {
             <Link href="/carer-burnout-assessment" className="navActionBtn">
               Carer Burnout Quiz
             </Link>
-            <StayConnectedTrigger />
+            <a href={site.stayConnected.url} className="navActionBtn">
+              {site.stayConnected.label}
+            </a>
           </div>
         </div>
       </Container>

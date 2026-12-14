@@ -34,15 +34,7 @@ export const site = {
   },
 
   stayConnected: {
-    heading: "Stay Connected",
-    blurbParagraphs: [
-      "Caring for someone you love can feel isolating at times. You don’t have to do it alone.",
-      "Join our community for supportive emails, practical tips, honest conversations, free resources, and gentle reminders to prioritise yourself too.",
-      "No pressure. No overwhelm. Just support from someone who truly understands what it’s like to be a carer.",
-    ],
-    ctaLabel: "Join the Community",
-    successMessage: "Thanks for joining the community! We'll be in touch soon.",
-    disclosureNote:
-      "By subscribing, you’ll receive occasional emails from The Turning Tides Project. You can unsubscribe at any time.",
+    label: "Stay Connected",
+    url: "https://go.turningtidesproject.com/stay-connected",
   },
 };
