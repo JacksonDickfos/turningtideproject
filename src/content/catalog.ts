@@ -247,8 +247,7 @@ export const freeResources: FreeResourceItem[] = [
       "A practical, compassionate guide to help you navigate the move into care — whether the decision is yours, shared with family, or being made by someone you love.",
     signupCtaLabel: "Download When It's Time",
     signupDownloadUrl: "https://go.turningtidesproject.com/when-its-time",
-    signupDisclosureNote:
-      "By downloading, you'll also receive helpful emails from The Turning Tides Project. You can unsubscribe anytime.",
+    signupDisclosureNote: "",
   },
   {
     type: "free_resource",
@@ -286,8 +285,7 @@ export const freeResources: FreeResourceItem[] = [
       "A simple way to get everything out of your head and onto paper — no organising, no fixing, just space to breathe.",
     signupCtaLabel: "Download The Brain Dump",
     signupDownloadUrl: "https://go.turningtidesproject.com/brain-dump",
-    signupDisclosureNote:
-      "By downloading, you'll also receive helpful emails from The Turning Tides Project. You can unsubscribe anytime.",
+    signupDisclosureNote: "",
   },
   {
     type: "free_resource",
@@ -328,8 +326,7 @@ export const freeResources: FreeResourceItem[] = [
       "The quiet conversations, unexpected laughs, precious memories, and special moments with the person you love.",
     signupCtaLabel: "Download Grateful Tides",
     signupDownloadUrl: "https://go.turningtidesproject.com/grateful-tides",
-    signupDisclosureNote:
-      "By downloading, you'll also receive helpful emails from The Turning Tides Project. You can unsubscribe anytime.",
+    signupDisclosureNote: "",
   },
 ];
 

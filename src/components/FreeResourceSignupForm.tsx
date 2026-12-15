@@ -52,9 +52,11 @@ export function FreeResourceSignupForm({
           <a className="button" href={downloadUrl}>
             {ctaLabel}
           </a>
-          <p className="muted freeFormDisclosure" style={{ margin: 0 }}>
-            {disclosureNote}
-          </p>
+          {disclosureNote.trim() ? (
+            <p className="muted freeFormDisclosure" style={{ margin: 0 }}>
+              {disclosureNote}
+            </p>
+          ) : null}
         </div>
       </div>
     );
@@ -91,9 +93,11 @@ export function FreeResourceSignupForm({
           {status === "submitting" ? "Sending…" : ctaLabel}
         </button>
 
-        <p className="muted freeFormDisclosure" style={{ margin: 0 }}>
-          {disclosureNote}
-        </p>
+        {disclosureNote.trim() ? (
+          <p className="muted freeFormDisclosure" style={{ margin: 0 }}>
+            {disclosureNote}
+          </p>
+        ) : null}
 
         {message ? (
           <p className="muted" style={{ margin: 0 }}>
