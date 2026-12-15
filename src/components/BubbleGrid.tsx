@@ -51,7 +51,10 @@ export function BubbleGrid({
 
         if (item.ctaHref) {
           return (
-            <article key={item.id} className={`bubble bubble--${item.id}`}>
+            <article
+              key={item.id}
+              className={`bubble bubble--hasCta bubble--${item.id}`}
+            >
               {media}
               {text}
               <div className="bubbleFooter">

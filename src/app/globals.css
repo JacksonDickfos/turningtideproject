@@ -977,6 +977,12 @@ dd {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
+  align-items: stretch;
+}
+
+.bubbleGrid > .bubble,
+.bubbleGrid > a.bubbleLink {
+  height: 100%;
 }
 
 @media (max-width: 900px) {
@@ -1383,6 +1389,9 @@ dd {
 }
 
 /* "Coming soon" ribbon overlays */
+.bubble--c-1 .bubbleMedia::after,
+.bubble--c-2 .bubbleMedia::after,
+.bubble--c-3 .bubbleMedia::after,
 .bubble--dp-3 .bubbleMedia::after {
   content: "Coming soon";
   position: absolute;
@@ -1430,8 +1439,19 @@ dd {
   transform: scale(0.75);
 }
 
+.bubble.bubble--hasCta {
+  display: flex;
+  flex-direction: column;
+  align-content: stretch;
+}
+
+.bubble.bubble--hasCta .bubbleText {
+  flex: 1 1 auto;
+}
+
 .bubbleFooter {
   margin-top: auto;
+  flex-shrink: 0;
 }
 
 .bubbleFooter .button.bubbleCta {
