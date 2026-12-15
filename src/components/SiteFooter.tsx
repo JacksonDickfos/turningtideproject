@@ -25,6 +25,7 @@ export function SiteFooter() {
             <Link href="/faqs">FAQs</Link>
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="/terms">Terms & Conditions</Link>
+            <a href={site.blog.url}>{site.blog.label}</a>
           </nav>
           <p className="muted">
             © {year} {site.name}. All rights reserved.
