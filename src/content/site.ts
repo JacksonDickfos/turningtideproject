@@ -37,4 +37,9 @@ export const site = {
     label: "Stay Connected",
     url: "https://go.turningtidesproject.com/stay-connected",
   },
+
+  blog: {
+    label: "Blog",
+    url: "https://go.turningtidesproject.com/the-turning-tides-library",
+  },
 };
