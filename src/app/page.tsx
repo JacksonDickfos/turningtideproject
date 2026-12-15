@@ -175,7 +175,7 @@ export default function Home() {
               <div className="stack" style={{ gap: 6 }}>
                 <h2 className="h2">Mini Courses</h2>
                 <p className="muted" style={{ margin: 0 }}>
-                  Short, supportive courses to help you care without burning out or losing yourself. No fluff. Built for real life.
+                  Practical mini courses to help you get organised, set boundaries and prioritise yourself while caring for someone you love.
                 </p>
               </div>
               <Link className="button secondary" href="/courses">
