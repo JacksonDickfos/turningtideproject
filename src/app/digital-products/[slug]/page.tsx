@@ -86,6 +86,9 @@ export default async function DigitalProductDetailPage({
 
   const isCareCompanion = product.slug === "the-care-companion";
   const isCareFramework = product.slug === "residential-aged-care-inspection-guide";
+  const purchaseLabel = product.purchaseCtaLabel ?? "Buy now";
+  const canPurchase =
+    product.status !== "coming_soon" && Boolean(product.stripeUrl?.trim());
 
   const galleryImages =
     product.gallery?.length
@@ -284,13 +287,13 @@ export default async function DigitalProductDetailPage({
                       <p className="muted" style={{ margin: 0 }}>
                         Approaching that decision with structure and clarity matters.
                       </p>
-                      {product.status === "coming_soon" || !product.stripeUrl ? (
+                      {!canPurchase ? (
                         <button className="button" type="button" disabled>
                           Buy Now
                         </button>
                       ) : (
                         <a className="button" href={product.stripeUrl}>
-                          Buy Now
+                          {purchaseLabel}
                         </a>
                       )}
                     </div>
@@ -462,7 +465,7 @@ export default async function DigitalProductDetailPage({
                         </p>
                       ) : null}
                       <a className="button" href={product.stripeUrl ?? "#"}>
-                        Buy now
+                        {purchaseLabel}
                       </a>
                     </div>
                   </section>
@@ -507,7 +510,7 @@ export default async function DigitalProductDetailPage({
                   </p>
                 ) : null}
 
-                {product.status === "coming_soon" || !product.stripeUrl ? (
+                {!canPurchase ? (
                   <button className="button" type="button" disabled>
                     Buy Now
                   </button>
@@ -519,7 +522,7 @@ export default async function DigitalProductDetailPage({
                       </p>
                     ) : null}
                     <a className="button" href={product.stripeUrl}>
-                      Buy now
+                      {purchaseLabel}
                     </a>
                   </>
                 )}

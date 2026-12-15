@@ -16,8 +16,10 @@ export type BaseCatalogItem = {
 
 export type DigitalProductItem = BaseCatalogItem & {
   type: "digital_product";
-  /** Stripe checkout URL (to be provided) */
+  /** Checkout or funnel URL */
   stripeUrl?: string;
+  /** Primary purchase button label on the product page */
+  purchaseCtaLabel?: string;
   priceLabel?: string;
   sidebarTitle?: string;
   sidebarSubtitle?: string;
@@ -57,7 +59,8 @@ export const digitalProducts: DigitalProductItem[] = [
     imageSrc: "/images/carecompanion6.png",
     imageAlt: "The Care Companion",
     status: "available",
-    stripeUrl: "https://buy.stripe.com/fZucMYb6u6yk0Ao9OH6oo00",
+    stripeUrl: "https://go.turningtidesproject.com/care-companion",
+    purchaseCtaLabel: "Get The Care Companion",
     priceLabel: "$49.95 AUD",
     sidebarTitle: "The Care Companion — Your Ultimate Caregiving Organiser.",
     sidebarSubtitle:
@@ -103,7 +106,8 @@ export const digitalProducts: DigitalProductItem[] = [
     imageSrc: "/images/The C.A.R.E. Framework - Website hero Image.jpg",
     imageAlt: "The C.A.R.E. Framework",
     status: "available",
-    stripeUrl: "https://buy.stripe.com/6oUcMYgqOf4Qere9OH6oo01",
+    stripeUrl: "https://go.turningtidesproject.com/care-framework",
+    purchaseCtaLabel: "Get The C.A.R.E. Framework",
     priceLabel: "$49.95 AUD",
     sidebarTitle: "The C.A.R.E. Framework",
     sidebarSubtitle:
