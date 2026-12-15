@@ -6,12 +6,14 @@ export function FreeResourceSignupForm({
   slug,
   ctaLabel,
   disclosureNote,
+  downloadUrl,
   firstNameLabel = "First Name",
   emailLabel = "Email Address",
 }: {
   slug: string;
   ctaLabel: string;
   disclosureNote: string;
+  downloadUrl?: string;
   firstNameLabel?: string;
   emailLabel?: string;
 }) {
@@ -41,6 +43,21 @@ export function FreeResourceSignupForm({
       setStatus("error");
       setMessage(err instanceof Error ? err.message : "Something went wrong");
     }
+  }
+
+  if (downloadUrl) {
+    return (
+      <div className="freeForm">
+        <div className="stack" style={{ gap: 10 }}>
+          <a className="button" href={downloadUrl}>
+            {ctaLabel}
+          </a>
+          <p className="muted freeFormDisclosure" style={{ margin: 0 }}>
+            {disclosureNote}
+          </p>
+        </div>
+      </div>
+    );
   }
 
   return (
@@ -87,4 +104,3 @@ export function FreeResourceSignupForm({
     </form>
   );
 }
-

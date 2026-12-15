@@ -78,6 +78,7 @@ export default async function FreeResourceDetailPage({
                       slug={resource.slug}
                       ctaLabel={resource.signupCtaLabel}
                       disclosureNote={resource.signupDisclosureNote}
+                      downloadUrl={resource.signupDownloadUrl}
                     />
                   </>
                 )}

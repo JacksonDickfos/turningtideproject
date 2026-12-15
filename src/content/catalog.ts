@@ -42,6 +42,8 @@ export type FreeResourceItem = BaseCatalogItem & {
   signupShortDescription: string;
   signupCtaLabel: string;
   signupDisclosureNote: string;
+  /** External funnel/checkout; when set, signup panel is copy + link button only */
+  signupDownloadUrl?: string;
 };
 
 export const digitalProducts: DigitalProductItem[] = [
@@ -243,7 +245,8 @@ export const freeResources: FreeResourceItem[] = [
     signupHeading: "Support for a big, emotional decision",
     signupShortDescription:
       "A practical, compassionate guide to help you navigate the move into care — whether the decision is yours, shared with family, or being made by someone you love.",
-    signupCtaLabel: "Download now",
+    signupCtaLabel: "Download When It's Time",
+    signupDownloadUrl: "https://go.turningtidesproject.com/when-its-time",
     signupDisclosureNote:
       "By downloading, you'll also receive helpful emails from The Turning Tides Project. You can unsubscribe anytime.",
   },
@@ -281,7 +284,8 @@ export const freeResources: FreeResourceItem[] = [
     signupHeading: "Clear your head in minutes",
     signupShortDescription:
       "A simple way to get everything out of your head and onto paper — no organising, no fixing, just space to breathe.",
-    signupCtaLabel: "Download now",
+    signupCtaLabel: "Download The Brain Dump",
+    signupDownloadUrl: "https://go.turningtidesproject.com/brain-dump",
     signupDisclosureNote:
       "By downloading, you'll also receive helpful emails from The Turning Tides Project. You can unsubscribe anytime.",
   },
@@ -322,7 +326,8 @@ export const freeResources: FreeResourceItem[] = [
     signupHeading: "A gentle space to capture the moments that matter.",
     signupShortDescription:
       "The quiet conversations, unexpected laughs, precious memories, and special moments with the person you love.",
-    signupCtaLabel: "Download now",
+    signupCtaLabel: "Download Grateful Tides",
+    signupDownloadUrl: "https://go.turningtidesproject.com/grateful-tides",
     signupDisclosureNote:
       "By downloading, you'll also receive helpful emails from The Turning Tides Project. You can unsubscribe anytime.",
   },
