@@ -1,6 +1,6 @@
 import Link from "next/link";
-import Image from "next/image";
 
+import { BubbleGrid } from "@/components/BubbleGrid";
 import { Container } from "@/components/Container";
 import { coursesPreview } from "@/content/previews";
 
@@ -16,38 +16,11 @@ export default function CoursesPage() {
             </p>
           </div>
 
-          <div className="bubbleGrid">
-            {coursesPreview.map((item) => (
-              <Link
-                key={item.id}
-                href={item.href}
-                className={`bubble bubble--${item.id} bubbleLink`}
-              >
-                <div className="bubbleMedia" style={{ overflow: "hidden" }}>
-                  {item.imageSrc ? (
-                    <Image
-                      src={item.imageSrc}
-                      alt={item.imageAlt ?? ""}
-                      fill
-                      sizes="(max-width: 900px) 100vw, 33vw"
-                      className="bubbleImage"
-                    />
-                  ) : (
-                    "Coming soon"
-                  )}
-                </div>
-                <div className="bubbleText">
-                  <div className="bubbleTitleGroup">
-                    <h2 className="h3">{item.title}</h2>
-                    {item.subtitle ? (
-                      <p className="muted bubbleSubtitle">{item.subtitle}</p>
-                    ) : null}
-                  </div>
-                  <p className="muted bubbleDesc">{item.description}</p>
-                </div>
-              </Link>
-            ))}
-          </div>
+          <BubbleGrid
+            items={coursesPreview}
+            headingLevel="h2"
+            emptyMediaLabel="Coming soon"
+          />
 
           <div className="buttonRow">
             <Link className="button secondary" href="/#courses">

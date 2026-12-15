@@ -32,6 +32,9 @@ export type CourseItem = BaseCatalogItem & {
   type: "course";
   introVideoUrl?: string;
   modules?: { title: string; bullets?: string[] }[];
+  /** External funnel for homepage / listing “Learn more” CTA */
+  learnMoreUrl?: string;
+  learnMoreLabel?: string;
 };
 
 export type FreeResourceItem = BaseCatalogItem & {
@@ -162,13 +165,15 @@ export const courses: CourseItem[] = [
     type: "course",
     id: "c-1",
     slug: "clear-the-chaos",
-    title: "Clear the Chaos",
-    subtitle: "Getting organised for carers",
+    title: "Getting Organised for Carers",
+    subtitle: "Practical ways to save time and make everyday life easier",
     description:
-      "A practical course to help you get things out of your head and into simple systems that actually work for carers.",
+      "Simple, practical strategies to help you stay organised, save time and manage everyday responsibilities more easily. From useful systems, and planning ahead, to small habits that make a real difference.",
     imageSrc: "/images/clearthechaos.png",
-    imageAlt: "Clear the Chaos",
-    status: "coming_soon",
+    imageAlt: "Getting Organised for Carers",
+    status: "available",
+    learnMoreUrl: "https://go.turningtidesproject.com/getting-organised-for-carers",
+    learnMoreLabel: "Learn more",
     introVideoUrl: "", // TODO: add hosted video URL
     modules: [
       { title: "Module 1: Getting the mental load out of your head" },
@@ -180,13 +185,15 @@ export const courses: CourseItem[] = [
     type: "course",
     id: "c-2",
     slug: "reclaiming-you",
-    title: "Reclaiming You",
-    subtitle: "Self-care for carers",
+    title: "Self-Care for Carers",
+    subtitle: "Reclaiming You",
     description:
-      "A realistic approach to self-care that fits around caring - not another thing to feel guilty about.",
+      "A realistic approach to prioritising your health and wellbeing, making more time for yourself and reconnecting with the parts of your life that caring has pushed aside.",
     imageSrc: "/images/reclaimingyou.png",
-    imageAlt: "Reclaiming You",
-    status: "coming_soon",
+    imageAlt: "Self-Care for Carers",
+    status: "available",
+    learnMoreUrl: "https://go.turningtidesproject.com/self-care-for-carers",
+    learnMoreLabel: "Learn more",
     introVideoUrl: "", // TODO: add hosted video URL
     modules: [
       { title: "Module 1: What self-care actually means for carers" },
@@ -198,13 +205,15 @@ export const courses: CourseItem[] = [
     type: "course",
     id: "c-3",
     slug: "protect-your-energy",
-    title: "Protect Your Energy",
-    subtitle: "Setting boundaries for carers",
+    title: "Setting Boundaries for Carers",
+    subtitle: "Finding balance without guilt, resentment or frustration",
     description:
-      "Learn how to set boundaries without guilt, conflict, or feeling selfish.",
+      "Practical strategies to help you set and maintain boundaries, protect your time and manage caring responsibilities without feeling guilty for having needs of your own.",
     imageSrc: "/images/protectyourenergy.png",
-    imageAlt: "Protect Your Energy",
-    status: "coming_soon",
+    imageAlt: "Setting Boundaries for Carers",
+    status: "available",
+    learnMoreUrl: "https://go.turningtidesproject.com/setting-boundaries-for-carers",
+    learnMoreLabel: "Learn more",
     introVideoUrl: "", // TODO: add hosted video URL
     modules: [
       { title: "Module 1: Boundaries basics" },

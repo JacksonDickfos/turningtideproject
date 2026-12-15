@@ -10,6 +10,8 @@ export type PreviewItem = {
   imageSrc?: string;
   imageAlt?: string;
   href: string;
+  ctaHref?: string;
+  ctaLabel?: string;
 };
 
 export const digitalProductsPreview: PreviewItem[] = digitalProducts.map((p) => ({
@@ -34,6 +36,8 @@ export const coursesPreview: PreviewItem[] = courses.map((c) => ({
   imageSrc: c.imageSrc,
   imageAlt: c.imageAlt,
   href: `/courses/${c.slug}`,
+  ctaHref: c.learnMoreUrl,
+  ctaLabel: c.learnMoreLabel,
 }));
 
 export const freeResourcesPreview: PreviewItem[] = freeResources.map((r) => ({

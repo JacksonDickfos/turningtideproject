@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
+import { BubbleGrid } from "@/components/BubbleGrid";
 import { Container } from "@/components/Container";
 import { HeroWaves } from "@/components/HeroWaves";
 import {
@@ -9,58 +10,6 @@ import {
   freeResourcesPreview,
 } from "@/content/previews";
 import { site } from "@/content/site";
-
-function BubbleGrid({
-  items,
-}: {
-  items: {
-    id: string;
-    href: string;
-    title: string;
-    subtitle?: string;
-    description: string;
-    longDescription?: string;
-    imageSrc?: string;
-    imageAlt?: string;
-  }[];
-}) {
-  return (
-    <div className="bubbleGrid">
-      {items.map((item) => (
-        <Link
-          key={item.id}
-          href={item.href}
-          className={`bubble bubble--${item.id} bubbleLink`}
-        >
-          <div className="bubbleMedia" style={{ overflow: "hidden" }}>
-            {item.imageSrc ? (
-              <Image
-                src={item.imageSrc}
-                alt={item.imageAlt ?? ""}
-                fill
-                sizes="(max-width: 900px) 100vw, 33vw"
-                className="bubbleImage"
-              />
-            ) : (
-              "Visual coming soon"
-            )}
-          </div>
-          <div className="bubbleText">
-            <div className="bubbleTitleGroup">
-              <h3 className="h3">{item.title}</h3>
-              {item.subtitle ? (
-                <p className="muted bubbleSubtitle">{item.subtitle}</p>
-              ) : null}
-            </div>
-            {item.description?.trim() ? (
-              <p className="muted bubbleDesc">{item.description}</p>
-            ) : null}
-          </div>
-        </Link>
-      ))}
-    </div>
-  );
-}
 
 export default function Home() {
   return (

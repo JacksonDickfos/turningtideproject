@@ -1383,9 +1383,6 @@ dd {
 }
 
 /* "Coming soon" ribbon overlays */
-.bubble--c-1 .bubbleMedia::after,
-.bubble--c-2 .bubbleMedia::after,
-.bubble--c-3 .bubbleMedia::after,
 .bubble--dp-3 .bubbleMedia::after {
   content: "Coming soon";
   position: absolute;
@@ -1431,6 +1428,27 @@ dd {
 .bubble--fr-2 .bubbleImage,
 .bubble--fr-3 .bubbleImage {
   transform: scale(0.75);
+}
+
+.bubbleFooter {
+  margin-top: auto;
+}
+
+.bubbleFooter .button.bubbleCta {
+  width: 100%;
+}
+
+.coursesSection .bubble .bubbleCta,
+#courses .bubble .bubbleCta {
+  background: var(--white);
+  color: var(--olive);
+}
+
+.coursesSection .bubble .bubbleCta:hover,
+#courses .bubble .bubbleCta:hover {
+  filter: brightness(0.98);
+  color: var(--olive);
+  text-decoration: none;
 }
 
 .bubbleText {
